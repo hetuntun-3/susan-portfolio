@@ -990,3 +990,7 @@ a.pcard:hover .pc-steps li:nth-child(4) { transition-delay: .12s; }
 .back-top a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; font: 13px/1 var(--font-mono); color: var(--ink); border: var(--border); background: var(--surface); text-decoration: none; }
 .back-top a:hover { background: var(--accent-tint); }
 .back-top + .case-nav { margin-top: var(--s-6); }
+
+/* Lab: slide decks shown as images */
+.slide-stack { display: grid; gap: var(--s-5); margin-top: var(--s-5); }
+.slide-stack img { width: 100%; height: auto; border: 1px solid rgba(0,0,0,.08); border-radius: 6px; }
