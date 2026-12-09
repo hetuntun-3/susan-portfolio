@@ -32,8 +32,8 @@ const { Content } = await render(entry);
       </div>
     </header>
     <div class="container reading">
-      {d.slides.length > 0 && <SlideViewer slides={d.slides} alts={d.slideAlts} pdf={d.slidesPdf} appendix={d.slidesAppendix} title={d.title} />}
       <div class="prose"><Content /></div>
+      {d.slides.length > 0 && <SlideViewer slides={d.slides} alts={d.slideAlts} pdf={d.slidesPdf} appendix={d.slidesAppendix} title={d.title} />}
     </div>
   </article>
 </Base>

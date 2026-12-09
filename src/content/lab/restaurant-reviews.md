@@ -145,3 +145,7 @@ slideAlts:
   - "Slide 66. Appendix A56 · Code Code for the Bib comparison: one regression per outcome, of the outcome on Bib and the controls…"
   - "Slide 67. Appendix A57 · Code Code for the before-and-after test: each restaurant is compared with itself, year by year What this…"
 ---
+
+**What we did.** We matched 430 French Bib restaurants with similar Selected restaurants at the same price, scored 16,494 of their Google reviews with an LLM (checked against hand coding), then followed 290 restaurants for two years before and after they gained or lost the Bib.
+
+**What we found.** At the same price, Bib reviews are kinder about price (69% vs 63% positive when price comes up), while stars and food ratings are the same. And restaurants about to gain the Bib were already rated higher two years before Michelin's decision. The label changes what diners talk about, but the restaurant earned the praise first.
