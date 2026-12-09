@@ -1,9 +1,9 @@
 ---
 // Slide deck viewer: one slide at a time, prev/next buttons, arrow keys, swipe.
-interface Props { slides: string[]; alts?: string[]; pdf?: string; title: string }
-const { slides, alts = [], pdf, title } = Astro.props;
+interface Props { slides: string[]; alts?: string[]; pdf?: string; title: string; appendix?: number }
+const { slides, alts = [], pdf, title, appendix } = Astro.props;
 ---
-<section class="slide-viewer" aria-roledescription="carousel" aria-label={`${title} slides`}>
+<section class="slide-viewer" data-appendix={appendix} aria-roledescription="carousel" aria-label={`${title} slides`}>
   <div class="sv-track" tabindex="0">
     {slides.map((src, i) => (
       <figure class="sv-slide" aria-roledescription="slide" aria-label={`${i + 1} of ${slides.length}`}>
@@ -15,6 +15,7 @@ const { slides, alts = [], pdf, title } = Astro.props;
     <button class="sv-btn" data-dir="-1" aria-label="Previous slide">←</button>
     <span class="sv-count label" aria-live="polite"><span class="sv-now">1</span> / {slides.length}</span>
     <button class="sv-btn" data-dir="1" aria-label="Next slide">→</button>
+    {appendix && <button class="sv-jump label" type="button">Appendix →</button>}
     {pdf && <a class="sv-pdf label" href={pdf} target="_blank" rel="noopener noreferrer">Open PDF ↗</a>}
   </div>
 </section>
@@ -36,7 +37,10 @@ const { slides, alts = [], pdf, title } = Astro.props;
   }
   .sv-btn:hover:not(:disabled) { background: var(--block-lab); }
   .sv-btn:disabled { opacity: .35; cursor: default; }
+  .sv-jump { font: inherit; font-size: var(--t-label); background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .sv-jump:hover { color: var(--accent); }
   .sv-pdf { margin-left: auto; color: var(--accent); }
+  @media (max-width: 480px) { .sv-controls { flex-wrap: wrap; } }
   @media (prefers-reduced-motion: no-preference) { .sv-track { scroll-behavior: smooth; } }
 </style>
 
@@ -48,12 +52,16 @@ const { slides, alts = [], pdf, title } = Astro.props;
     const total = track.children.length;
     const index = () => Math.round(track.scrollLeft / track.clientWidth);
     const go = (i: number) => track.scrollTo({ left: Math.max(0, Math.min(total - 1, i)) * track.clientWidth });
+    const jump = viewer.querySelector<HTMLButtonElement>('.sv-jump');
+    const appendixAt = Number(viewer.dataset.appendix || 0) - 1;
     const update = () => {
       const i = index();
+      if (jump) jump.textContent = i >= appendixAt ? '↺ Back to start' : 'Appendix →';
       now.textContent = String(i + 1);
       prev.disabled = i === 0;
       next.disabled = i === total - 1;
     };
+    jump?.addEventListener('click', () => go(index() >= appendixAt ? 0 : appendixAt));
     prev.addEventListener('click', () => go(index() - 1));
     next.addEventListener('click', () => go(index() + 1));
     track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });

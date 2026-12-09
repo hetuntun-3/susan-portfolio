@@ -7,6 +7,7 @@ date: 2026-12-09
 skills: [Web scraping, Excel, LLMs, Review coding]
 summary: We studied what a Michelin Bib Gourmand changes for diners, using Google reviews of restaurants in France.
 slidesPdf: /michelin-bib-gourmand-slides.pdf
+slidesAppendix: 10
 slides:
   - /images/michelin/slide-01.webp
   - /images/michelin/slide-02.webp
@@ -17,6 +18,64 @@ slides:
   - /images/michelin/slide-07.webp
   - /images/michelin/slide-08.webp
   - /images/michelin/slide-09.webp
+  - /images/michelin/slide-10.webp
+  - /images/michelin/slide-11.webp
+  - /images/michelin/slide-12.webp
+  - /images/michelin/slide-13.webp
+  - /images/michelin/slide-14.webp
+  - /images/michelin/slide-15.webp
+  - /images/michelin/slide-16.webp
+  - /images/michelin/slide-17.webp
+  - /images/michelin/slide-18.webp
+  - /images/michelin/slide-19.webp
+  - /images/michelin/slide-20.webp
+  - /images/michelin/slide-21.webp
+  - /images/michelin/slide-22.webp
+  - /images/michelin/slide-23.webp
+  - /images/michelin/slide-24.webp
+  - /images/michelin/slide-25.webp
+  - /images/michelin/slide-26.webp
+  - /images/michelin/slide-27.webp
+  - /images/michelin/slide-28.webp
+  - /images/michelin/slide-29.webp
+  - /images/michelin/slide-30.webp
+  - /images/michelin/slide-31.webp
+  - /images/michelin/slide-32.webp
+  - /images/michelin/slide-33.webp
+  - /images/michelin/slide-34.webp
+  - /images/michelin/slide-35.webp
+  - /images/michelin/slide-36.webp
+  - /images/michelin/slide-37.webp
+  - /images/michelin/slide-38.webp
+  - /images/michelin/slide-39.webp
+  - /images/michelin/slide-40.webp
+  - /images/michelin/slide-41.webp
+  - /images/michelin/slide-42.webp
+  - /images/michelin/slide-43.webp
+  - /images/michelin/slide-44.webp
+  - /images/michelin/slide-45.webp
+  - /images/michelin/slide-46.webp
+  - /images/michelin/slide-47.webp
+  - /images/michelin/slide-48.webp
+  - /images/michelin/slide-49.webp
+  - /images/michelin/slide-50.webp
+  - /images/michelin/slide-51.webp
+  - /images/michelin/slide-52.webp
+  - /images/michelin/slide-53.webp
+  - /images/michelin/slide-54.webp
+  - /images/michelin/slide-55.webp
+  - /images/michelin/slide-56.webp
+  - /images/michelin/slide-57.webp
+  - /images/michelin/slide-58.webp
+  - /images/michelin/slide-59.webp
+  - /images/michelin/slide-60.webp
+  - /images/michelin/slide-61.webp
+  - /images/michelin/slide-62.webp
+  - /images/michelin/slide-63.webp
+  - /images/michelin/slide-64.webp
+  - /images/michelin/slide-65.webp
+  - /images/michelin/slide-66.webp
+  - /images/michelin/slide-67.webp
 slideAlts:
   - "Slide 1. Title slide: The label, or the restaurant?"
   - "Slide 2. Our research path: three questions"
@@ -27,4 +86,62 @@ slideAlts:
   - "Slide 7. Layer 3: diners saw it two years before Michelin did"
   - "Slide 8. So what: next steps for Michelin, restaurants and diners"
   - "Slide 9. Limits and next steps"
+  - "Slide 10. Appendix contents"
+  - "Slide 11. Appendix A1 · US phase The road map of the US phase: from the 18,422 restaurants in the Michelin file to the 602 whose…"
+  - "Slide 12. Appendix A2 · US phase In the US file, awards sort by price tier: Bibs sit at $ and $$, Stars at $$$ and $$$$, and…"
+  - "Slide 13. Appendix A3 · US phase The regression: which restaurant characteristics in the Michelin file make a Bib and not a…"
+  - "Slide 14. Appendix A4 · US phase Price was the only thing that reliably separated a US Bib from a Selected: at $$$ the odds fall…"
+  - "Slide 15. Appendix A5 · US phase The file carried 2024 awards, so we re-labelled every US restaurant with its 2025 award and kept…"
+  - "Slide 16. Appendix A6 · US phase How the US reviews were compared: two tests, both are on restaurants instead of single reviews…"
+  - "Slide 17. Appendix A7 · US phase What the model was told for the US scoring: four topics, a 1 to 5 scale, and five rules The four…"
+  - "Slide 18. Appendix A8 · US phase US review scores: no difference between Bib and Selected on food, service, value or ambience…"
+  - "Slide 19. Appendix A9 · US phase Reading blind and testing 16 review themes: nothing told a US Bib from a Selected 1. Blind…"
+  - "Slide 20. Appendix A10 · US phase What the US phase could not settle, and how each problem shaped the France design What was…"
+  - "Slide 21. Appendix A11 · Data and pipeline Two labels at the same price tiers, and one pipeline for 16,494 reviews The France…"
+  - "Slide 22. Appendix A12 · Data The three datasets side by side: the US file, France 2026, and France before and after a Bib change…"
+  - "Slide 23. Appendix A13 · Data Inside the same two price tiers, Bib and Selected restaurants already look alike on paper, before…"
+  - "Slide 24. Appendix A14 · Papers The papers we consulted: why we needed each one, and what it decided in our work Paper Why we…"
+  - "Slide 25. Appendix A15 · Matching How the match was built: from the characteristics Michelin lists and its own words 01 Sample 02…"
+  - "Slide 26. Appendix A16 · Matching Michelin’s description text separates the two labels better than all 35 listed characteristics…"
+  - "Slide 27. Appendix A17 · Matching Propensity scores overlap almost completely, so every Bib has close Selected candidates…"
+  - "Slide 28. Appendix A18 · Matching Matching closed most of the largest gaps between the groups Standardized mean difference, Bib…"
+  - "Slide 29. Appendix A19 · Matching Validation: the matched Selected are closer to the Bibs than any of 1,000 random draws of…"
+  - "Slide 30. Appendix A20 · Matching Five ways of matching give the same picture; the main run balances best 1. Did the matching…"
+  - "Slide 31. Appendix A21 · Data After matching on paper, the two groups’ Google reviews also look alike in ratings, although Bibs…"
+  - "Slide 32. Appendix A22 · Data What one Google review gives us before any scoring: stars, a date, the text and the price paid One…"
+  - "Slide 33. Appendix A23 · Review scoring The review scoring follows Boughanmi, Jedidi & Jedidi step by step; what we changed is…"
+  - "Slide 34. Appendix A24 · Review scoring The codebook came from the reviews themselves: 12 attributes, 52 features Attribute…"
+  - "Slide 35. Appendix A25 · Review scoring Finding the attributes: the paper’s prompt, long lists back, merged by hand to 12 The…"
+  - "Slide 36. Appendix A26 · Review scoring What counts as price and value: four features, with the stated price kept apart from the…"
+  - "Slide 37. Appendix A27 · Review scoring The six prompts: what the model is asked at each step, and what it must return Prompt…"
+  - "Slide 38. Appendix A28 · Review scoring Prompts 2 and 3 as written: assigning sentences to attributes, then judging one attribute…"
+  - "Slide 39. Appendix A29 · Review scoring Step-by-step scoring was the most dependable of three ways tested, and the price result…"
+  - "Slide 40. Appendix A30 · Review scoring Two ways of scoring agree on every attribute except reputation, which we then fixed…"
+  - "Slide 41. Appendix A31 · Review scoring What counts as reputation and guide recognition: naming a guide, or saying how well known…"
+  - "Slide 42. Appendix A32 · Review scoring The model’s overall sentiment tracks the stars the reviewer gave How the model read each…"
+  - "Slide 43. Appendix A33 · Review scoring The 12 attribute scores measure different things: no pair correlates above 0.30…"
+  - "Slide 44. Appendix A34 · Review scoring Human coders match the LLM on price and overall tone; hospitality is looser Agreement…"
+  - "Slide 45. Appendix A35 · Bib vs matched Selected Of 12 attributes, only price and reputation are mentioned more at Bibs than at…"
+  - "Slide 46. Appendix A36 · Bib vs matched Selected When a topic comes up, price is the only one judged more kindly at Bibs Share of…"
+  - "Slide 47. Appendix A37 · Bib vs matched Selected The Bib’s advantage on value is not a food-quality advantage in disguise…"
+  - "Slide 48. Appendix A38 · Bib vs matched Selected A gap this size would take a bill about €11 lower, but Bibs are only €3 cheaper…"
+  - "Slide 49. Appendix A39 · Bib vs matched Selected Google’s own ratings and diners’ stated expectations are the same for Bib and…"
+  - "Slide 50. Appendix A40 · Bib vs matched Selected Tests fixed before we looked, run four ways: only price and guide talk differ…"
+  - "Slide 51. Appendix A41 · Bib vs matched Selected What the matched comparison could not settle, and why we then followed…"
+  - "Slide 52. Appendix A42 · Before and after The road map of question 3: the same restaurants followed for two years before and two…"
+  - "Slide 53. Appendix A43 · Data Every year 50 to 75 restaurants gain the Bib and 40 to 90 lose it: enough movement to study Bib…"
+  - "Slide 54. Appendix A44 · Before and after The test: 290 restaurants followed for four years around a change of Bib status 01 2…"
+  - "Slide 55. Appendix A45 · Before and after Ratings slip a little after the Bib change date in all three groups, stable Bibs…"
+  - "Slide 56. Appendix A46 · Before and after After the Bib label changed, new Bibs draw more price and guide talk than dropped ones…"
+  - "Slide 57. Appendix A47 · Before and after With stable Bibs as the control group, the only significant change is the fall in price…"
+  - "Slide 58. Appendix A48 · Before and after Diners name the guide more once a restaurant gains the Bib Gained the Bib Stable Bib…"
+  - "Slide 59. Appendix A49 · Before and after Caution: price talk rises at Bibs that were new to the guide, while Bibs promoted from…"
+  - "Slide 60. Appendix A50 · Before and after Two years before any Bib change, future Bibs already outscore stable Bibs Measure…"
+  - "Slide 61. Appendix A51 · Before and after What this design can and cannot show Design limits This is not an experiment, because…"
+  - "Slide 62. Appendix A52 · Code Code for the US regression: the Firth logistic regression, as written in the team’s notebook What…"
+  - "Slide 63. Appendix A53 · Code Code for the propensity score: a penalised logistic regression, with every restaurant scored by a…"
+  - "Slide 64. Appendix A54 · Code Code for the pairing: each Bib is paired with one Selected inside a caliper, and all pairs are…"
+  - "Slide 65. Appendix A55 · Code Code for the review scoring: one review is scored in steps, and the model keeps its earlier answers…"
+  - "Slide 66. Appendix A56 · Code Code for the Bib comparison: one regression per outcome, of the outcome on Bib and the controls…"
+  - "Slide 67. Appendix A57 · Code Code for the before-and-after test: each restaurant is compared with itself, year by year What this…"
 ---

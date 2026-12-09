@@ -60,6 +60,7 @@ const lab = defineCollection({
     slides: z.array(z.string()).default([]), // slide images shown in a viewer on the lab page
     slideAlts: z.array(z.string()).default([]),
     slidesPdf: z.string().optional(),
+    slidesAppendix: z.number().optional(), // slide number where the appendix starts
   }),
 });
 
