@@ -57,6 +57,9 @@ const lab = defineCollection({
     credit: z.string().optional(),
     linkPending: z.string().optional(), // text shown when the link isn't ready
     draft: z.boolean().default(false), // true = hidden from the live site
+    slides: z.array(z.string()).default([]), // slide images shown in a viewer on the lab page
+    slideAlts: z.array(z.string()).default([]),
+    slidesPdf: z.string().optional(),
   }),
 });
 

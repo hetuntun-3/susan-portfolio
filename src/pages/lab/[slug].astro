@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { hasBody } from '../../lib/lab';
+import SlideViewer from '../../components/SlideViewer.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection(
@@ -31,6 +32,7 @@ const { Content } = await render(entry);
       </div>
     </header>
     <div class="container reading">
+      {d.slides.length > 0 && <SlideViewer slides={d.slides} alts={d.slideAlts} pdf={d.slidesPdf} title={d.title} />}
       <div class="prose"><Content /></div>
     </div>
   </article>
