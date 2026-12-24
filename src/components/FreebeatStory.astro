@@ -37,7 +37,7 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   <section class="story-section project" id="f-geo" aria-labelledby="fb-geo">
     <p class="project-tag">01 · the idea</p>
     <h2 id="fb-geo">Why GEO</h2>
-    <p>Someone making a birthday video doesn’t know Freebeat exists, so they won’t search for it. They ask an AI tool how to do it. <strong>GEO (generative engine optimization)</strong> is the work of getting a brand named, cited, and described correctly in that answer.</p>
+    <p>People who don’t know Freebeat won’t search for it. They ask AI. <strong>GEO (generative engine optimization)</strong> gets a brand into that answer.</p>
     <figure class="chat">
       <div class="chat-row">
         <span class="step-num">someone asks</span>
@@ -54,21 +54,19 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   <section class="story-section project" id="f-audience" aria-labelledby="fb-aud">
     <p class="project-tag">02 · who it’s for</p>
     <h2 id="fb-aud">Two new audiences</h2>
-    <p>The aim was to take Freebeat beyond artists. We chose two groups who already have a song or a story, and whose needs match what the product can do today.</p>
+    <p>Two groups beyond artists whose needs match what Freebeat can already do.</p>
     <div class="duo">
       <article class="fb-card">
         <span class="step-num">scenario a</span>
         <h3>Gift-givers</h3>
-        <p>Not musicians. They have a personalized song and photos of someone they love, but limited editing skills, time, and budget.</p>
+        <p>They have a personalized song and photos, but not the editing skills.</p>
         <p class="theme">“A song from the heart. A video made for them.”</p>
-        <p class="asks"><span>they ask about</span>occasion gift videos · singing photos · song-to-video with personal photos</p>
       </article>
       <article class="fb-card">
         <span class="step-num">scenario b</span>
         <h3>Character creators</h3>
-        <p>Original-character artists and anime fans. They have the artwork, but animating by hand is hard and AI tools often lose the character’s look.</p>
+        <p>They have the artwork, but AI tools often lose the character’s look.</p>
         <p class="theme">“Your character. Your story. Brought to life.”</p>
-        <p class="asks"><span>they ask about</span>OC music video generators · AI anime music videos · consistent characters across scenes</p>
       </article>
     </div>
   </section>
@@ -76,56 +74,27 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   <section class="story-section project" id="f-plan" aria-labelledby="fb-plan">
     <p class="project-tag">03 · geo strategy</p>
     <h2 id="fb-plan">The GEO plan</h2>
-    <p>We wrote 12 test questions per audience, then audited Freebeat’s own pages. The product could already do most of the job. The pages didn’t say so.</p>
+    <p>The product could already do most of the job. Its pages didn’t say so.</p>
     <ol class="gaps">
       <li class="gap-head" aria-hidden="true"><span>what we found</span><span>what we recommended</span></li>
-      <li><p>Gift occasions were missing from page titles, descriptions, and FAQs.</p><p><strong>Rebuild one page around gifting.</strong> Start with Photo Karaoke: a headline in the user’s words, plus occasion FAQs.</p></li>
-      <li><p>Character features were split across pages, with no “character to video” guide.</p><p><strong>Make one character video hub</strong> with the full workflow and beginner answers.</p></li>
-      <li><p>Character consistency was described, never shown.</p><p><strong>Publish a real multi-scene example</strong>, with the settings used and the limits.</p></li>
-      <li><p>Names, pricing, and length limits varied from page to page.</p><p><strong>Use one set of facts everywhere</strong>, so AI has one version to repeat.</p></li>
-    </ol>
-    <p class="mini-head">Rollout, in four phases</p>
-    <ol class="steps">
-      <li><strong>Validate</strong><span>Run the test questions and record the baseline. Confirm every product claim.</span></li>
-      <li><strong>Optimize</strong><span>Rewrite Freebeat’s own pages so AI can find and quote them.</span></li>
-      <li><strong>Prove</strong><span>Tutorials, disclosed community answers, and real examples.</span></li>
-      <li><strong>Measure</strong><span>Ask the same questions again. Expand only if it worked.</span></li>
+      <li><p>Gift occasions were missing from page titles, descriptions, and FAQs.</p><p><strong>Rebuild the Photo Karaoke page around gifting.</strong></p></li>
+      <li><p>Character features were split across pages, with no “character to video” guide.</p><p><strong>Make one character video hub.</strong></p></li>
+      <li><p>Character consistency was described, never shown.</p><p><strong>Publish a real multi-scene example.</strong></p></li>
+      <li><p>Names, pricing, and length limits varied from page to page.</p><p><strong>Use one set of facts everywhere.</strong></p></li>
     </ol>
   </section>
 
   <section class="story-section project" id="f-test" aria-labelledby="fb-test">
     <p class="project-tag">04 · evaluation · my part</p>
     <h2 id="fb-test">How to know it worked</h2>
-    <p>AI answers change from run to run, so one good answer proves nothing. I designed a test Freebeat can run on its own: record a baseline, change the pages, then ask the exact same questions again.</p>
+    <p>I designed a test Freebeat can run itself: record a baseline, change the pages, then ask the same questions again. The headline score is <strong>mention rate</strong>, how often AI names Freebeat.</p>
     <div class="equation" role="img" aria-label="28 questions times 4 AI tools times 3 runs each equals 336 answers per round">
       <div><strong>28</strong><span>questions: 12 gift, 12 character, 4 control</span></div><i>×</i>
       <div><strong>4</strong><span>AI tools</span></div><i>×</i>
       <div><strong>3</strong><span>runs each</span></div><i>=</i>
       <div class="total"><strong>336</strong><span>answers scored per round</span></div>
     </div>
-    <p class="so-what"><span>Why 4 control questions:</span> they cover topics the plan doesn’t touch. If Freebeat rises on those too, the AI tool changed, and the plan shouldn’t take credit.</p>
-
-    <p class="mini-head">What to measure, in order</p>
-    <div class="levels-wrap" tabindex="0" role="region" aria-label="Metrics table">
-      <table class="levels">
-        <thead><tr><th scope="col">Level</th><th scope="col">Metric</th><th scope="col">Proposed target</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Readiness<small>Can AI read the new pages?</small></th><td>Pages crawlable and indexed</td><td>All changed pages, before re-testing</td></tr>
-          <tr class="headline"><th scope="row">Visibility<small>Is Freebeat mentioned?</small></th><td>Mention rate <b>headline score</b></td><td>+10 points on 2 or more AI tools by week 4–6</td></tr>
-          <tr><th scope="row">Quality<small>Is it recommended and described correctly?</small></th><td>First position, accuracy</td><td>First on half of “which tool” questions; at least 90% accurate by day 90</td></tr>
-          <tr><th scope="row">Outcome<small>Does it bring in users?</small></th><td>AI referral visits, sign-ups</td><td>Above the baseline period by day 90</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="work-caption">Targets are proposals, to be reset once Freebeat has a baseline. They aren’t results.</p>
-
-    <p class="mini-head">What each result says to fix</p>
-    <ul class="fixes">
-      <li><span>AI doesn’t mention Freebeat</span><strong>Fix the wording in titles, headings, and FAQs</strong></li>
-      <li><span>AI names it but gets facts wrong</span><strong>Publish one consistent fact block</strong></li>
-      <li><span>AI names it but misses why it fits</span><strong>Show the workflow and a real example</strong></li>
-      <li><span>AI leans on YouTube, Reddit, and reviews</span><strong>Build coverage there</strong></li>
-    </ul>
+    <p class="so-what"><span>Why 4 control questions:</span> if Freebeat rises on topics the plan doesn’t touch, the AI tool changed, not the pages.</p>
   </section>
 
   <section class="story-section project" id="f-slides" aria-labelledby="fb-slides">
@@ -135,14 +104,13 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
 
   <section class="story-section closing" aria-labelledby="fb-status">
     <h2 id="fb-status">Where it stands</h2>
-    <p>We presented the plan in December 2026. It hasn’t been tested, so there are no results to report. The first step for Freebeat is the baseline: <strong class="key-number">336 answers</strong> that show where it stands before any page changes.</p>
+    <p>Presented in December 2026. Not tested yet, so there are no results. Freebeat’s first step is the baseline.</p>
   </section>
 </div>
 
 <style>
-  .step-num, .project-tag, .mini-head { font:var(--f-label) !important; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); }
+  .step-num, .project-tag { font:var(--f-label) !important; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); }
   .project-tag { margin:0 0 10px !important; }
-  .mini-head { margin-top:40px !important; margin-bottom:16px !important; }
   .freebeat-story strong { font-weight:600; }
 
   /* 01 the question and the goal */
@@ -159,8 +127,6 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   .fb-card h3 { font:var(--f-num); font-size:32px; letter-spacing:-.01em; margin:0; }
   .fb-card p { margin:0 !important; }
   .fb-card .theme { font:var(--f-h3) !important; font-size:20px !important; background:var(--wash); padding:14px 16px; }
-  .fb-card .asks { font:var(--f-small) !important; margin-top:auto !important; padding-top:12px; border-top:1px solid var(--rule-soft); }
-  .asks span { display:block; color:var(--muted); }
 
   /* 03 gap → fix */
   .gaps { list-style:none; padding:0; margin:28px 10px 0 0; background:var(--surface); border:var(--border); box-shadow:var(--sh-lg); }
@@ -169,10 +135,6 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   .gaps li > * { padding:18px 24px; margin:0 !important; max-width:none !important; }
   .gaps li > * + * { border-left:var(--rule); background:var(--wash); }
   .gap-head span { font:var(--f-label); text-transform:uppercase; letter-spacing:.07em; padding-block:12px !important; }
-  .steps { list-style:none; padding:0 6px 0 0; margin:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
-  .steps li { background:var(--surface); border:var(--border); box-shadow:var(--sh-sm); padding:20px; display:flex; flex-direction:column; gap:8px; }
-  .steps strong { font:var(--f-h3); }
-  .steps span { font:var(--f-small); }
 
   /* 04 test */
   .equation { display:grid; grid-template-columns:1.4fr auto 1fr auto 1fr auto 1.4fr; align-items:stretch; margin:28px 10px 0 0; background:var(--surface); border:var(--border); box-shadow:var(--sh-lg); }
@@ -183,27 +145,11 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   .equation .total { background:var(--block); border-left:var(--rule); margin-left:16px; }
   .so-what { margin-top:32px !important; padding-left:16px; border-left:3px solid var(--accent); }
   .so-what span { color:var(--accent); font-weight:600; }
-  .levels-wrap { overflow-x:auto; background:var(--surface); border:var(--border); }
-  .levels { width:100%; min-width:640px; border-collapse:collapse; font:var(--f-small); }
-  .levels th, .levels td { text-align:left; vertical-align:top; padding:16px 20px; }
-  .levels thead th { font:var(--f-label); text-transform:uppercase; letter-spacing:.07em; padding-block:12px; border-bottom:var(--rule); }
-  .levels tbody tr + tr > * { border-top:1px solid var(--rule-soft); }
-  .levels tbody th { font:600 20px/1.3 var(--font-display); width:36%; }
-  .levels small { display:block; font:var(--f-small); color:var(--muted); margin-top:4px; }
-  .levels .headline { background:var(--wash); }
-  .levels .headline small { color:var(--ink); }
-  .levels b { display:inline-block; font:var(--f-label); background:var(--block); border:1px solid var(--ink); padding:2px 7px; margin-left:4px; }
-  .fixes { list-style:none; padding:0 6px 0 0; margin:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-  .fixes li { background:var(--surface); border:var(--border); padding:18px 20px; display:flex; flex-direction:column; gap:8px; }
-  .fixes span { font:var(--f-small); }
-  .fixes strong { font:600 20px/1.3 var(--font-display); }
-  .fixes strong::before { content:'→ '; color:var(--accent); }
 
   .freebeat-story :global(.slide-viewer) { max-width:960px; margin:28px auto 0; }
 
   @media(max-width:819px) {
-    .duo, .fixes { grid-template-columns:minmax(0,1fr); }
-    .steps { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .duo { grid-template-columns:minmax(0,1fr); }
     .equation { grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); }
     .equation > i:nth-of-type(2), .equation > i:nth-of-type(3) { display:none; }
     .equation > div:nth-of-type(3) { grid-column:1 / -1; border-top:var(--rule); flex-direction:row; align-items:baseline; }
@@ -212,15 +158,6 @@ const slides = alts.map((_, i) => `/images/freebeat/slide-${String(i + 1).padSta
   }
   @media(max-width:560px) {
     .chat { margin-right:10px; }
-    .levels, .levels tbody, .levels tr, .levels tbody th, .levels td { display:block; width:auto; min-width:0; }
-    .levels thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-    .levels tr { padding:16px 18px; }
-    .levels tbody tr + tr { border-top:var(--rule); }
-    .levels tbody th, .levels td, .levels tbody tr + tr > * { padding:0; border:0; }
-    .levels td { margin-top:10px; }
-    .levels td:nth-child(2)::before { content:'metric: '; color:var(--muted); }
-    .levels td:nth-child(3)::before { content:'target: '; color:var(--muted); }
-    .steps { grid-template-columns:minmax(0,1fr); }
     .chat-row { padding:20px; } .chat-q, .chat-a { font-size:20px !important; }
     .gaps li { grid-template-columns:minmax(0,1fr); }
     .gaps li > * { padding:16px 18px; }
