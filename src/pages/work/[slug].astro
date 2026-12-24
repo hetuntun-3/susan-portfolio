@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import DreameStory from '../../components/DreameStory.astro';
 import InstaStory from '../../components/InstaStory.astro';
+import FreebeatStory from '../../components/FreebeatStory.astro';
 import CaseOverview from '../../components/CaseOverview.astro';
 import '../../styles/case-story.css';
 import { getCollection, render } from 'astro:content';
@@ -17,7 +18,7 @@ export async function getStaticPaths() {
 
 const { entry, prev, next } = Astro.props;
 const d = entry.data;
-const visualCase = entry.id === 'insta360' || entry.id === 'dreame';
+const visualCase = ['insta360', 'dreame', 'freebeat'].includes(entry.id);
 const { Content } = await render(entry);
 // Lets you write **bold** inside TL;DR values in the front-matter
 const md = (s: string) =>
@@ -43,6 +44,7 @@ const highlightNumbers = (s: string) => md(s).replace(/(40\+|~300|\b(?:100|12|8|
 
     {entry.id === 'insta360' && <InstaStory />}
     {entry.id === 'dreame' && <DreameStory />}
+    {entry.id === 'freebeat' && <FreebeatStory />}
     <div class="container reading">
       {d.tldr.length > 0 && (
         <section class="tldr" aria-label="TL;DR">

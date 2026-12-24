@@ -6,7 +6,7 @@
   --paper: #FAF8F4; --surface: #FFFFFF; --ink: #141414; --muted: #5B5853; --rule-soft: #D9D4CA;
   --accent: #C2410C; --accent-dark: #9A3412; --accent-tint: #FBE3D6;
   --data: #1F3A93; --data-tint: #DCE3F7;
-  --block-insta360: #F2CF1D; --block-dreame: #CDBEF2; --block-lab: #B9DCC8; --block-writing: #F4C7B5; --block-soon: #E4E0D8;
+  --block-insta360: #F2CF1D; --block-dreame: #CDBEF2; --block-freebeat: #B5D9F2; --block-lab: #B9DCC8; --block-writing: #F4C7B5; --block-soon: #E4E0D8;
   --status-progress-bg: #FDF0C4; --status-done-bg: #DCE3F7;
 
   --font-display: 'Fraunces', Georgia, serif;
@@ -836,6 +836,7 @@ a.pcard:hover .pmore { text-decoration: underline; text-underline-offset: 4px; }
 .site-header { view-transition-name: site-header; }
 .pcard[href="/work/insta360"] .pcover, body[data-case="insta360"] .case-title-panel { view-transition-name: cover-insta360; }
 .pcard[href="/work/dreame"] .pcover, body[data-case="dreame"] .case-title-panel { view-transition-name: cover-dreame; }
+.pcard[href="/work/freebeat"] .pcover, body[data-case="freebeat"] .case-title-panel { view-transition-name: cover-freebeat; }
 ::view-transition-group(*) { animation-duration: .5s; animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
 ::view-transition-old(root) { animation: vt-out .22s ease-in both; }
 ::view-transition-new(root) { animation: vt-in .38s cubic-bezier(.165, .84, .44, 1) .08s both; }

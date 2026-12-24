@@ -7,8 +7,8 @@ import { getCollection } from 'astro:content';
 const work = (await getCollection('work', (e) => !e.data.draft))
   .sort((a, b) => a.data.order - b.data.order);
 ---
-<Base title="Work" description="Case studies from Insta360 and Dreame: rider selection, launch decks, creators, social plans and press data.">
-  <TitleBar title="work" subtitle="case studies, newest first" />
+<Base title="Work" description="Case studies from Insta360, Dreame, and a GEO plan for Freebeat: research, launch decks, creators, press data, and AI search.">
+  <TitleBar title="work" subtitle="internships, then class projects" />
   <section class="section" style="padding-top: var(--s-8)">
     <div class="container">
       <WorkProjects entries={work} />

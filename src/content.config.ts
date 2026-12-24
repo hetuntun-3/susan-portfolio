@@ -10,7 +10,7 @@ const work = defineCollection({
     lead: z.string().optional(),
     timeline: z.string(),
     tag: z.string(),
-    block: z.enum(['insta360', 'dreame', 'lab', 'writing', 'soon']),
+    block: z.enum(['insta360', 'dreame', 'freebeat', 'lab', 'writing', 'soon']),
     order: z.number(),
     featured: z.boolean().default(false),
     comingSoon: z.boolean().default(false),

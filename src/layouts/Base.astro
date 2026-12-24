@@ -16,7 +16,7 @@ const nav = [
   { href: '/about', label: 'about' },
 ];
 const isActive = (href: string) => path === href || path.startsWith(href + '/');
-const caseNames: Record<string, string> = { insta360: 'Insta360', dreame: 'Dreame' };
+const caseNames: Record<string, string> = { insta360: 'Insta360', dreame: 'Dreame', freebeat: 'Freebeat' };
 const caseName = caseSlug ? caseNames[caseSlug] : undefined;
 const gaOn = site.gaId && !site.gaId.includes('XXXX');
 ---
