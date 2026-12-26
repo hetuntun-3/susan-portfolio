@@ -35,7 +35,9 @@ const highlightNumbers = (s: string) => md(s).replace(/(40\+|~300|\b(?:100|12|8|
         <h1>{d.headline?.split('Back-to-School').map((part, i) => <>{i > 0 && <span style="white-space:nowrap">Back-to-School</span>}{part}</>)}</h1>
         {visualCase && <svg class="case-flourish" viewBox="0 0 240 160" fill="none" aria-hidden="true"><path d="M10 125C60 125 58 40 120 60S181 145 230 26" stroke="currentColor" stroke-width="2" stroke-dasharray="5 7"/><circle cx="10" cy="125" r="5" fill="currentColor"/><circle cx="230" cy="26" r="5" fill="currentColor"/><path d="M156 20v40m-20-20h40m-34-14 28 28m0-28-28 28" stroke="currentColor" stroke-width="2"/></svg>}
         </div>
-        {visualCase ? <div class="case-intro-grid">
+        {visualCase && !d.lead ? <div class="case-intro-grid solo">
+          <section aria-label="About this project"><p set:html={md(d.caseSummary ?? '')} /></section>
+        </div> : visualCase ? <div class="case-intro-grid">
           <section aria-label="Project context"><h2>The project</h2><p>{d.caseSummary}</p></section>
           <section aria-label="My responsibility"><h2>What I did</h2><p set:html={highlightNumbers(d.lead ?? '')} /></section>
         </div> : d.lead && <p class="lead">{d.lead}</p>}
@@ -85,6 +87,9 @@ const highlightNumbers = (s: string) => md(s).replace(/(40\+|~300|\b(?:100|12|8|
   .visual-case .case-head { padding-bottom:28px; }
   .case-intro-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; margin-top:0; }
   .case-intro-grid section { min-width:0; }
+  .case-intro-grid.solo { grid-template-columns:minmax(0,1fr); }
+  .case-intro-grid.solo p { max-width:none; }
+  .case-intro-grid.solo :global(strong) { font-weight:600; }
   .case-intro-grid h2 { font:400 15px/1.6 var(--font-mono); margin-bottom:8px; color:var(--muted); }
   .case-intro-grid p { font-size:15px; line-height:1.75; margin:0; max-width:54ch; }
   @media(max-width:699px) { .case-intro-grid { grid-template-columns:minmax(0,1fr); gap:0; } .case-intro-grid p { font-size:14px; } .case-intro-grid h2 { font-size:14px; } }
